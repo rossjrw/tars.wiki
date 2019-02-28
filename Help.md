@@ -9,13 +9,17 @@ Whenever you see a command such as `.search`, keep in mind that you can also use
 * [General Commands](#general)
     * [Search](#search)
     * [Regex Search](#regexsearch)
-    * [Show More
+    * [Show More](#showmore)
     * [Tags](#tags)
     * [User](#user)
     * [Author Page](#au)
     * [Alias](#alias)
 * [Staff-Only Commands](#staffonly)
     * [Promote](#promote)
+
+
+***
+
 
 <a name="noncommand" />
 # Non-Commands
