@@ -2,6 +2,10 @@ TARS is an IRC bot primarily for aiding IO in social media promotion, but also h
 
 Whenever you see a command such as `.search`, keep in mind that you can also use this command by pinging TARS at the start of your message: `TARS: search`
 
+Command templates: `.commandname requiredargument [optionalargument] [--tagged taggedargument]`
+
+"commandname" is the name of the command. "requiredargument" is required. Anything in [square brackets] is not required. Tagged arguments must come after their tag - for example, in the above command `.commandname requiredargument --tagged taggedargument` is valid, but `.commandname requiredargument taggedargument` is not.
+
 ##### Table of Contents
 * [Non-Commands](#noncommand)
     * [SCP-matching](#scpmatch)
@@ -118,19 +122,23 @@ Find pages with the given tags.
 
 ## .user
 
+`.user username`
+
 Fetches the Wikidot user page for a given user. Must specify their Wikidot username exactly.
 
 <a name="au" />
 
 ## .authorpage, .author, .au
 
-Fetches the author page for a given user. Must specify their Wikidot username exactly. If not specified, it'll attempt to match your IRC name (and any aliases, see the **`alias`** command).
+`.au [username]`
+
+Fetches the author page for a given user. You must specify their Wikidot name exactly, although if you name an IRC user, TARS will check its list of aliases (see **`.alias`**) as well. If you don't specify anyone, TARS will try to find your author page instead (and it'll check your aliases, too).
 
 <a name="alias" />
 
 ## .alias
 
-Add an alternate name for yourself into TARS' database.
+Add an alternate name for yourself into TARS' database. It's currently only used for **`.authorpage`**.
 
 <a name="staffonly" />
 
