@@ -2,9 +2,19 @@ TARS is an IRC bot primarily for aiding IO in social media promotion, but also h
 
 Whenever you see a command such as `.search`, keep in mind that you can also use this command by pinging TARS at the start of your message: `TARS: search`
 
+# Non-Command Behaviour
+
+Sometimes, TARS can do things without you needing to send a command.
+
+## SCP-matching
+
+
+
 # General Commands
 
 ## .search, .sea, .s
+
+Searches the wiki for pages, and provides URLs and basic info about the page that matches your search criteria.
 
 `.search [title] [--tags tags] [--author author] [--rating rating] [--created created] [--fullname] [--regex] [--summary]`
 
@@ -20,13 +30,62 @@ Filter pages by a rating number. Prefix the number with any of `>`, `<`, `=`. De
 Filter pages by date of creation. Rewrite dates are ignored. Date must be of the format YYYY-MM-DD, YYYY-MM or YYYY. Can use the same prefixes as **rating**, and also supports ranges of dates in the same way.
 * **--fullname, -f**<br>
 Instead of searching for all words in the **title**, TARS will search for a page that exactly matches the **title** (SCP titles included).
-
-* **--regex, -r**<br>
+* **--regex, -x**<br>
 Instead of treating the **title** as a series of words, TARS will treat it as a single regular expression. If **-r** is specified, **-f** will do nothing. You must start and end the regular expression with `/`.
-
 * **--summary, -u, -s**<br>
 Instead of providing a link to a single article, TARS will summarise all articles that match the search criteria.
 
-Example: `TARS: search -t +scp +meta -r >100 -c 2014`
+Example: `TARS: search -t +scp +meta -r >100 -c 2014` - _matches pages tagged both "scp" and "meta" with a rating of more than 100 posted in 2014_
 
-If TARS finds more that one article that matches your criteria, it will provide a list of matches and ask if you meant any of them. To pick your article from the list, see the `showmore` command.
+If TARS finds more that one article that matches your criteria, it will provide a list of matches and ask if you meant any of them. To pick your article from the list, see the **`showmore`** command.
+
+## .regexsearch, .regexsea, .rsea, .rs
+
+Exactly the same as **`search`**, except the **--regex** flag is enabled by default.
+
+Example: `.rs /^SCP-\d*2/` - _matches articles that start with "SCP-" followed by any amount of numbers so long as that number ends in a 2_
+
+## .showmore, .sm
+
+When TARS presents you with a list of articles to pick from, use this command to pick which one you want to see.
+
+Example: `.sm 2` - _pick the 2nd article from the list_
+
+Anyone can **`.sm`** one of TARS' lists, even if they didn't send the command that created it.
+
+You can always **`.sm`** the last list that TARS created in a given channel, even if TARS has been offline. When a new list is created in a channel, it will overwrite the old list.
+
+Over time, TARS will learn which articles are picked more often than others, and will move those to the top of the list.
+
+## .tags
+
+Find pages with the given tags.
+
+`.tags tale alchemy-department` is the same as `.search -t +tale +alchemy-department`.
+
+## .user
+
+Fetches the Wikidot user page for a given user. Must specify their Wikidot username exactly.
+
+## .authorpage, .author, .au
+
+Fetches the author page for a given user. Must specify their Wikidot username exactly. If not specified, it'll attempt to match your IRC name (and any aliases, see the **`alias`** command).
+
+## .alias
+
+Add an alternate name for yourself into TARS' database.
+
+# Staff-Only Commands
+
+Some commands are reserved for SCP staff only.
+
+## .promote
+
+Promote an article or message on SCP social media.
+
+`.promote [message] [--article article] [--image image] [--facebook image] [--twitter image] [--reddit image] [--tumblr image] [--instagram image]`
+
+* **message**<br>
+The message to be posted in the announcement.
+* **--article, -a**<br>
+The full URL of the article that needs promotion.
