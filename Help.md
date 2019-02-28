@@ -22,6 +22,7 @@ Whenever you see a command such as `.search`, keep in mind that you can also use
 
 
 <a name="noncommand" />
+
 # Non-Commands
 
 Sometimes, TARS can do things without you needing to send a command.
