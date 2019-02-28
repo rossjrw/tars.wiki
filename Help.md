@@ -8,7 +8,23 @@ Sometimes, TARS can do things without you needing to send a command.
 
 ## SCP-matching
 
+TARS will automatically provide a link for a message that's just an SCP number (it'll ignore any pings in the message). It'll also provide a link for a message that contains an SCP number prefixed with "!", e.g. "!SCP-4000".
 
+## Chevronning
+
+`TARS: ^`
+
+Tagging TARS in a message that's just a caret (or a chevron) is like saying "TARS, take a good hard look at the last message that was posted". TARS will take a look at the message above the chevron and attempt to parse any command that's there. If it doesn't find anything, it'll move up to the previous message, and will keep doing so until it finds a command (or until it's tried 10 messages).
+
+Chevronning has a variety of effects:
+* If the message contains any SCP numbers, TARS will provide links for them all
+* If the whole message body, minus any pings, is a match for an article on the wiki, TARS will provide a link for it
+* If TARS finds a command that starts with the wrong character (e.g. `!search` or `search`), it will execute it
+* Otherwise, TARS will not do anything.
+
+Append a number after the chevron to change how many messages are checked, e.g. `TARS: ^ 20`. There is a hard limit of 50.
+
+An empty message that pings TARS and nothing else, eg `TARS:`, is equivalent to `TARS: ^ 1`.
 
 # General Commands
 
