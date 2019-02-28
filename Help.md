@@ -28,11 +28,13 @@ Whenever you see a command such as `.search`, keep in mind that you can also use
 Sometimes, TARS can do things without you needing to send a command.
 
 <a name="scpmatch" />
+
 ## SCP-matching
 
 TARS will automatically provide a link for a message that's just an SCP number (it'll ignore any pings in the message). It'll also provide a link for a message that contains an SCP number prefixed with "!", e.g. "!SCP-4000".
 
 <a name="chevronning" />
+
 ## Chevronning
 
 `TARS: ^`
@@ -50,9 +52,11 @@ Append a number after the chevron to change how many messages are checked, e.g. 
 An empty message that pings TARS and nothing else, eg `TARS:`, is equivalent to `TARS: ^ 1`.
 
 <a name="general" />
+
 # General Commands
 
 <a name="search" />
+
 ## .search, .sea, .s
 
 Searches the wiki for pages, and provides URLs and basic info about the page that matches your search criteria.
@@ -81,6 +85,7 @@ Example: `TARS: search -t +scp +meta -r >100 -c 2014` - _matches pages tagged bo
 If TARS finds more that one article that matches your criteria, it will provide a list of matches and ask if you meant any of them. To pick your article from the list, see the **`showmore`** command.
 
 <a name="regexsearch" />
+
 ## .regexsearch, .regexsea, .rsea, .rs
 
 Exactly the same as **`search`**, except the **--regex** flag is enabled by default.
@@ -88,6 +93,7 @@ Exactly the same as **`search`**, except the **--regex** flag is enabled by defa
 Example: `.rs /^SCP-\d*2/` - _matches articles that start with "SCP-" followed by any amount of numbers so long as that number ends in a 2_
 
 <a name="showmore" />
+
 ## .showmore, .sm
 
 When TARS presents you with a list of articles to pick from, use this command to pick which one you want to see.
@@ -101,6 +107,7 @@ You can always **`.sm`** the last list that TARS created in a given channel, eve
 Over time, TARS will learn which articles are picked more often than others, and will move those to the top of the list.
 
 <a name="tags" />
+
 ## .tags
 
 Find pages with the given tags.
@@ -108,26 +115,31 @@ Find pages with the given tags.
 `.tags tale alchemy-department` is the same as `.search -t +tale +alchemy-department`.
 
 <a name="user" />
+
 ## .user
 
 Fetches the Wikidot user page for a given user. Must specify their Wikidot username exactly.
 
 <a name="au" />
+
 ## .authorpage, .author, .au
 
 Fetches the author page for a given user. Must specify their Wikidot username exactly. If not specified, it'll attempt to match your IRC name (and any aliases, see the **`alias`** command).
 
 <a name="alias" />
+
 ## .alias
 
 Add an alternate name for yourself into TARS' database.
 
 <a name="staffonly" />
+
 # Staff-Only Commands
 
 Some commands are reserved for SCP staff only.
 
 <a name="promote" />
+
 ## .promote
 
 Promote an article or message on SCP social media.
