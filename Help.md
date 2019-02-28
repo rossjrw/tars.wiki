@@ -4,18 +4,18 @@ Whenever you see a command such as `.search`, keep in mind that you can also use
 
 ##### Table of Contents
 * [Non-Commands](#noncommand)
- * [SCP-matching](#scpmatch)
- * [Chevronning](#chevronning)
+    * [SCP-matching](#scpmatch)
+    * [Chevronning](#chevronning)
 * [General Commands](#general)
- * [Search](#search)
- * [Regex Search](#regexsearch)
- * [Show More
- * [Tags](#tags)
- * [User](#user)
- * [Author Page](#au)
- * [Alias](#alias)
+    * [Search](#search)
+    * [Regex Search](#regexsearch)
+    * [Show More
+    * [Tags](#tags)
+    * [User](#user)
+    * [Author Page](#au)
+    * [Alias](#alias)
 * [Staff-Only Commands](#staffonly)
- * [Promote](#promote)
+    * [Promote](#promote)
 
 <a name="noncommand" />
 # Non-Commands
