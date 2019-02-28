@@ -83,9 +83,25 @@ Some commands are reserved for SCP staff only.
 
 Promote an article or message on SCP social media.
 
-`.promote [message] [--article article] [--image image] [--facebook image] [--twitter image] [--reddit image] [--tumblr image] [--instagram image]`
+`.promote [message] [--article article] [--image image] [--facebook image] [--twitter image] [--tumblr image] [--reddit] [--instagram]`
 
 * **message**<br>
-The message to be posted in the announcement.
+The message to be posted in the announcement. If you don't supply a message, TARS will ask you for separate messages.
 * **--article, -a**<br>
 The full URL of the article that needs promotion.
+* **--image, -m**<br>
+The full URL of an image to send with the post.
+* **--facebook, -f**<br>
+* **--twitter, -w**<br>
+* **--tumblr, -b**<br>
+* **--reddit, -r**<br>
+* **--instagram, -i**<br>
+Include any or all of these tags to post to the respective social media accounts. Include a "true" or "false" after each one to include the image specified in **--image**. Default is "true". Reddit will always be false and Instagram will always be true (if you don't specify an image, you won't be able to post to Instagram).
+
+The **`.promote`** command can only be used by an **operator** or higher in #site42, the Internet Outreach channel.
+
+Once you've called **`.promote`**, TARS will message you privately. This private conversation will not be logged and the bot owner will not have access to these message. TARS will take you through a series of simple questions to confirm that you do actually want to post things to the social media accounts.
+
+TARS will ask you for passwords and/or API keys to the accounts. These are necessary in order for TARS to post. At the end of the session, you'll be asked whether or not you want to keep the passwords saved. If you do, it'll make things faster next time by keeping the passwords in an encrypted file. If you don't, the passwords will be purged.
+
+At any point during the session, type "ABORT" to cancel everything.
