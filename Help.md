@@ -147,13 +147,20 @@ Fetches the author page for a given user. You must specify their Wikidot name ex
 
 ## .alias
 
-`.alias name [name] [name]...`
+`.alias [names] [--remove] [--list]`
 
 Add an alternate name(s) for yourself into TARS' database. These names are used for **`.authorpage`** and **`.seen`**.
 
+* **names:**<br>
+A list of names to associate with your current IRC name. Separate multiple names with spaces. If your name contains a space, wrap it in quotes.
+* **--remove, r:**<br>
+Instead of being added to the database, the names will be removed.
+* **--list, -l:**
+List all aliases associated with your name.
+
 If TARS notices that you look up a single person a lot, it'll ask if that person is you and recommend that you add that name as an alias. It will only do this once.
 
-Example: `.alias Bond James_Bond 007`
+Example: `.alias "James Bond" James_Bond 007`
 
 <a name="seen" />
 
