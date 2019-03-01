@@ -86,6 +86,8 @@ Filter pages by exact author name.
 Filter pages by a rating number. Prefix the number with any of `>`, `<`, `=`. Default is `>`. Can also specify a range of ratings with two dots, e.g. `20..50`.
 * **--created, -c**<br>
 Filter pages by date of creation. Rewrite dates are ignored. Date must be of the format YYYY-MM-DD, YYYY-MM or YYYY. Can use the same prefixes as **rating**, and also supports ranges of dates in the same way.
+* **--category, -y**<br>
+Filter pages by Wikidot categories. The default value is "_default" (uncategorised pages). Use `-y *` to select all categories.
 * **--fullname, -f**<br>
 Instead of searching for all words in the **title**, TARS will search for a page that exactly matches the **title** (SCP titles included).
 * **--regex, -x**<br>
@@ -155,7 +157,7 @@ Add an alternate name(s) for yourself into TARS' database. These names are used 
 A list of names to associate with your current IRC name. Separate multiple names with spaces. If your name contains a space, wrap it in quotes.
 * **--remove, r:**<br>
 Instead of being added to the database, the names will be removed.
-* **--list, -l:**
+* **--list, -l:**<br>
 List all aliases associated with your name.
 
 If TARS notices that you look up a single person a lot, it'll ask if that person is you and recommend that you add that name as an alias. It will only do this once.
