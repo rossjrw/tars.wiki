@@ -6,6 +6,10 @@ Command templates: `.commandname requiredargument [optionalargument] [--tagged t
 
 "commandname" is the name of the command. "requiredargument" is required. Anything in [square brackets] is not required. Tagged arguments must come after their tag - for example, in the above command `.commandname requiredargument --tagged taggedargument` is valid, but `.commandname requiredargument taggedargument` is not.
 
+If jarvis or Secretary_Helen are in a channel, TARS will ignore any commands that they would usually pick up on. However, if either of those bots fails the request (e.g. not finding anything in a **`.search`**) then TARS will try as well.
+
+To force TARS to parse a command, either ping it at the start of the message, or prefix the command with a "t", e.g. `**.tsearch`**.
+
 ##### Table of Contents
 * [Non-Commands](#noncommand)
     * [SCP-matching](#scpmatch)
@@ -18,8 +22,10 @@ Command templates: `.commandname requiredargument [optionalargument] [--tagged t
     * [User](#user)
     * [Author Page](#au)
     * [Alias](#alias)
+    * [Seen](#seen)
 * [Staff-Only Commands](#staffonly)
     * [Promote](#promote)
+* [Controller-only Commands](#controller)
 
 
 ***
@@ -43,15 +49,18 @@ TARS will automatically provide a link for a message that's just an SCP number (
 
 `TARS: ^`
 
-Tagging TARS in a message that's just a caret (or a chevron) is like saying "TARS, take a good hard look at the last message that was posted". TARS will take a look at the message above the chevron and attempt to parse any command that's there. If it doesn't find anything, it'll move up to the previous message, and will keep doing so until it finds a command (or until it's tried 10 messages).
+Tagging TARS in a message that's just a caret (or a chevron) is like saying "TARS, take a good hard look at the last message that was posted". TARS will take a look at the message above the chevron and attempt to parse any command that's there. If it doesn't find anything, it'll move up to the previous message, and will keep doing so until it finds a command.
 
 Chevronning has a variety of effects:
 * If the message contains any SCP numbers, TARS will provide links for them all
 * If the whole message body, minus any pings, is a match for an article on the wiki, TARS will provide a link for it
 * If TARS finds a command that starts with the wrong character (e.g. `!search` or `search`), it will execute it
+* If TARS finds a command that it previously ignored because another bot was present, it will execute it
 * Otherwise, TARS will not do anything.
 
-Append a number after the chevron to change how many messages are checked, e.g. `TARS: ^ 20`. There is a hard limit of 50.
+Append a number after the chevron to change how many messages are checked, e.g. `TARS: ^ 20`. There is a hard limit of 50, and the default is 10.
+
+Change the number of chevrons to skip commands. `^` will execute the first command that is found, `^^` will skip the first command and execute the second command, and so on.
 
 An empty message that pings TARS and nothing else, eg `TARS:`, is equivalent to `TARS: ^ 1`.
 
@@ -138,7 +147,25 @@ Fetches the author page for a given user. You must specify their Wikidot name ex
 
 ## .alias
 
-Add an alternate name for yourself into TARS' database. It's currently only used for **`.authorpage`**.
+`.alias name [name] [name]...`
+
+Add an alternate name(s) for yourself into TARS' database. These names are used for **`.authorpage`** and **`.seen`**.
+
+If TARS notices that you look up a single person a lot, it'll ask if that person is you and recommend that you add that name as an alias. It will only do this once.
+
+Example: `.alias Bond James_Bond 007`
+
+<a name="seen" />
+
+## .seen
+
+`.seen name`
+
+TARS will tell you when this user was last active.
+
+It'll tell you two things:
+1. When the user last sent a message in this channel
+2. When the user last sent a message in any channel
 
 <a name="staffonly" />
 
@@ -174,3 +201,12 @@ Once you've called **`.promote`**, TARS will message you privately. This private
 TARS will ask you for passwords and/or API keys to the accounts. These are necessary in order for TARS to post. At the end of the session, you'll be asked whether or not you want to keep the passwords saved. If you do, it'll make things faster next time by keeping the passwords in an encrypted file. If you don't, the passwords will be purged.
 
 At any point during the session, type "ABORT" to cancel everything.
+
+<a name="controller" />
+
+# Controller-only Commands
+
+The following commands will only work if you are a Controller of TARS. The bot owner picks who the Controllers are.
+
+* **.leave:** Leave the current channel
+* **.die, .shutdown, .kys:** Shutdown TARS completely
