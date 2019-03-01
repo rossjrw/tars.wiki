@@ -87,7 +87,7 @@ Filter pages by a rating number. Prefix the number with any of `>`, `<`, `=`. De
 * **--created, -c**<br>
 Filter pages by date of creation. Rewrite dates are ignored. Date must be of the format YYYY-MM-DD, YYYY-MM or YYYY. Can use the same prefixes as **rating**, and also supports ranges of dates in the same way.
 * **--category, -y**<br>
-Filter pages by Wikidot categories. The default value is "_default" (uncategorised pages). Use `-y *` to select all categories.
+Filter pages by Wikidot categories. The default value is "_default" (uncategorised pages). Use `-y *` or just `-y` to select all categories.
 * **--fullname, -f**<br>
 Instead of searching for all words in the **title**, TARS will search for a page that exactly matches the **title** (SCP titles included).
 * **--regex, -x**<br>
