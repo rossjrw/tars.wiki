@@ -1,4 +1,5 @@
 | Just want a quick list of commands? See [Quick Commands](https://github.com/rossjrw/tars/wiki/Quick-Commands) |
+| --- |
 
 TARS is an IRC bot primarily for aiding IO in social media promotion, but also has a bunch of other things it can do. The following is a list of all the commands that TARS knows.
 
