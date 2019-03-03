@@ -1,6 +1,5 @@
-<p align="center">
-<table><tr><th>Just want a quick list of commands? See <a href="https://github.com/rossjrw/tars/wiki/Quick-Commands">Quick Commands</a></th></tr></table>
-</p>
+| Just want a quick list of commands? See [Quick Commands](https://github.com/rossjrw/tars/wiki/Quick-Commands) |
+| --- |
 
 TARS is an IRC bot primarily for aiding IO in social media promotion, but also has a bunch of other things it can do. The following is a list of all the commands that TARS knows.
 
@@ -18,6 +17,7 @@ To force TARS to parse a command, either ping it at the start of the message, or
 * [Non-Commands](#noncommand)
     * [SCP-matching](#scpmatch)
     * [Chevronning](#chevronning)
+    * [Joining/Leaving](#jl)
 * [General Commands](#general)
     * [Search](#search)
     * [Regex Search](#regexsearch)
@@ -67,6 +67,14 @@ Append a number after the chevron to change how many messages are checked, e.g. 
 Change the number of chevrons to skip commands. `^` will execute the first command that is found, `^^` will skip the first command and execute the second command, and so on.
 
 An empty message that pings TARS and nothing else, eg `TARS:`, is equivalent to `TARS: ^ 1`.
+
+<a name="jl" />
+
+## Joining/Leaving
+
+TARS will join any channel that it's invited to. This channel will be added to the auto-join list.
+
+If TARS is kicked from a channel, it will leave, and the channel will be removed from the auto-join list.
 
 <a name="general" />
 
@@ -221,5 +229,6 @@ At any point during the session, type "ABORT" to cancel everything.
 
 The following commands will only work if you are a Controller of TARS. The bot owner picks who the Controllers are.
 
+* **.join channel:** Join a channel
 * **.leave:** Leave the current channel
 * **.die, .shutdown, .kys:** Shutdown TARS completely
