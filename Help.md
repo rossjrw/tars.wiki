@@ -11,7 +11,7 @@ Command templates: `.commandname requiredargument [optionalargument] [--tagged t
 
 If jarvis or Secretary_Helen are in a channel, TARS will ignore any commands that they would usually pick up on. However, if either of those bots fails the request (e.g. not finding anything in a **`.search`**) then TARS will try as well.
 
-To force TARS to parse a command, either ping it at the start of the message, or prefix the command with a "t", e.g. **`.tsearch`**.
+To force TARS to parse a command, either ping it at the start of the message, or prefix the command with a quote mark, e.g. **`"search`**.
 
 ##### Table of Contents
 * [Non-Commands](#noncommand)
@@ -79,6 +79,12 @@ If TARS is kicked from a channel, it will leave, and the channel will be removed
 <a name="general" />
 
 # General Commands
+
+<a name="help" />
+
+## .help
+
+Provides a link to both this page and [Quick Commands](https://github.com/rossjrw/tars/wiki/Quick-Commands).
 
 <a name="search" />
 
