@@ -157,3 +157,4 @@ Promote an article or message on SCP social media.
 * **.join channel:** Join a channel
 * **.leave:** Leave the current channel
 * **.die, .shutdown, .kys:** Shutdown TARS completely
+* **.autojoin [--list] [--add channels] [--remove channels]:** View, add to or remove from the autojoin list
