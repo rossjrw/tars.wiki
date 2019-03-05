@@ -238,3 +238,4 @@ The following commands will only work if you are a Controller of TARS. The bot o
 * **.join channel:** Join a channel
 * **.leave:** Leave the current channel
 * **.die, .shutdown, .kys:** Shutdown TARS completely
+* **.autojoin [--list] [--add channels] [--remove channels]:** View, add to or remove from the autojoin list
