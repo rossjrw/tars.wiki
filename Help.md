@@ -95,7 +95,7 @@ Searches the wiki for pages, and provides URLs and basic info about the page tha
 `.search [title] [--tags tags] [--author author] [--rating rating] [--created created] [--fullname] [--regex] [--summary]`
 
 * **title**<br>
-Search for pages whose title contains all of these words. Words are space-separated. Anything wrapped in quotes will be treated as a single word.
+Search for pages whose title contains all of these words. Words are space-separated. If neither **-f** nor **-x** are present, anything wrapped in quotes (`"`) will be treated as a single word.
 * **--tags, -t**<br>
 Filter pages by tags. `+scp` means pages tagged scp. `-scp` means pages not tagged scp. Default is "+".
 * **--author, -a**<br>
@@ -107,9 +107,9 @@ Filter pages by date of creation. Rewrite dates are ignored. Date must be of the
 * **--category, -y**<br>
 Filter pages by Wikidot categories. The default value is "_default" (uncategorised pages). Use `-y *` or just `-y` to select all categories.
 * **--fullname, -f**<br>
-Instead of searching for all words in the **title**, TARS will search for a page that exactly matches the **title** (SCP titles included).
+Instead of searching for all words in **title**, TARS will search for a page that exactly matches the **title** (SCP titles included).
 * **--regex, -x**<br>
-Instead of treating the **title** as a series of words, TARS will treat it as a single regular expression. If **-r** is specified, **-f** will do nothing. You must start and end the regular expression with `/`.
+Instead of treating **title** as a series of words, TARS will treat it as a single regular expression. If **-r** is specified, **-f** will do nothing. You must start and end the regular expression with `/`.
 * **--summary, -u, -s**<br>
 Instead of providing a link to a single article, TARS will summarise all articles that match the search criteria.
 
