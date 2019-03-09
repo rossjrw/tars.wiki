@@ -9,9 +9,9 @@ Command templates: `.commandname requiredargument [optionalargument] [--tagged t
 
 "commandname" is the name of the command. "requiredargument" is required. Anything in [square brackets] is not required. Tagged arguments must come after their tag - for example, in the above command `.commandname requiredargument --tagged taggedargument` is valid, but `.commandname requiredargument taggedargument` is not.
 
-If jarvis or Secretary_Helen are in a channel, TARS will ignore any commands that they would usually pick up on. However, if either of those bots fails the request (e.g. not finding anything in a **`.search`**) then TARS will try as well.
+If jarvis or Secretary_Helen are in the channel, TARS will ignore any commands that they would usually pick up on. However, if either of those bots fails the request (e.g. not finding anything in a **`.search`**) then TARS will try as well. (If TARS also fails to find anything, it won't say anything.)
 
-To force TARS to parse a command, either ping it at the start of the message, or prefix the command with a quote mark, e.g. **`"search`**.
+To force TARS to parse a command, either ping it at the start of the message, or prefix the command with two dots, e.g. **`..search`**.
 
 ##### Table of Contents
 * [Non-Commands](#noncommand)
@@ -19,6 +19,7 @@ To force TARS to parse a command, either ping it at the start of the message, or
     * [Chevronning](#chevronning)
     * [Joining/Leaving](#jl)
 * [General Commands](#general)
+    * [Help](#help)
     * [Search](#search)
     * [Regex Search](#regexsearch)
     * [Show More](#showmore)
