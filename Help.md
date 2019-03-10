@@ -237,6 +237,7 @@ At any point during the session, type "ABORT" to cancel everything.
 The following commands will only work if you are a Controller of TARS. The bot owner picks who the Controllers are.
 
 * **.join channel:** Join a channel
-* **.leave:** Leave the current channel
-* **.die, .shutdown, .kys:** Shutdown TARS completely
+* **.leave [channel]:** Leave the current channel or a given one
+* **.die, .shutdown, .kys:** Robots dream of electric sheep
 * **.autojoin [--list] [--add channels] [--remove channels]:** View, add to or remove from the autojoin list
+* **.ff [--add ff] [--remove ff] [--list]:** You know what this does already
