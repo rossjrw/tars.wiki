@@ -23,6 +23,7 @@ To force TARS to parse a command, either ping it at the start of the message, or
     * [Search](#search)
     * [Regex Search](#regexsearch)
     * [Show More](#showmore)
+    * [Last Created](#lastcreated)
     * [Tags](#tags)
     * [User](#user)
     * [Author Page](#au)
@@ -140,6 +141,19 @@ You can always **`.sm`** the last list that TARS created in a given channel, eve
 
 Over time, TARS will learn which articles are picked more often than others, and will move those to the top of the list.
 
+<a name="lastcreated">
+
+## .lastcreated, .lc, .l, .recent
+
+TARS will generate a list of the most recently created pages. 
+
+`.lc [number]`
+
+* **number**<br>
+Change the number of new pages to be listed. The default is 3. The maximum is 10 or the channel's flood limit, whichever is lower. 
+
+This command is on a cooldown to help prevent spam. The cooldown is one minute multiplied by `number`.
+
 <a name="tags" />
 
 ## .tags
@@ -148,7 +162,7 @@ Find pages with the given tags.
 
 `.tags tale alchemy-department` is the same as `.search -t +tale +alchemy-department`.
 
-<a name="user" />
+<a name="user">
 
 ## .user
 
