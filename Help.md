@@ -97,7 +97,7 @@ Searches the wiki for pages, and provides URLs and basic info about the page tha
 `.search [title] [--tags tags] [--author author] [--rating rating] [--created created] [--fullname] [--regex] [--summary]`
 
 * **title**<br>
-Search for pages whose title contains all of these words. Words are space-separated. If neither **-f** nor **-x** are present, anything wrapped in quotes (`"`) will be treated as a single word.
+Search for pages whose title contains all of these words. Words are space-separated. If neither **-f** nor **-x** are present, anything wrapped in quotes (`"`) will be treated as a single word. Not case sensitive.
 * **--tags, -t**<br>
 Filter pages by tags. `+scp` means pages tagged scp. `-scp` means pages not tagged scp. Default is "+".
 * **--author, -a**<br>
@@ -105,9 +105,9 @@ Filter pages by exact author name.
 * **--rating, -r**<br>
 Filter pages by a rating number. Prefix the number with any of `>`, `<`, `=`. Default is `>`. Can also specify a range of ratings with two dots, e.g. `20..50`.
 * **--created, -c**<br>
-Filter pages by date of creation. Rewrite dates are ignored. Date must be of the format YYYY-MM-DD, YYYY-MM or YYYY. Can use the same prefixes as **rating**, and also supports ranges of dates in the same way.
+Filter pages by date of creation. Rewrite dates are ignored. Date must be of the format YYYY-MM-DD, YYYY-MM or YYYY. Can use the same prefixes as **rating**, and also supports ranges of dates in the same way.<br>
 * **--category, -y**<br>
-Filter pages by Wikidot categories. The default value is "_default" (uncategorised pages). Use `-y *` or just `-y` to select all categories.
+Exactly the same as **--tags**, except for Wikidot categories instead. Reminder: the default page category is "_default".
 * **--fullname, -f**<br>
 Instead of searching for all words in **title**, TARS will search for a page that exactly matches the **title** (SCP titles included).
 * **--regex, -x**<br>
@@ -115,7 +115,9 @@ Instead of treating **title** as a series of words, TARS will treat it as a sing
 * **--summary, -u, -s**<br>
 Instead of providing a link to a single article, TARS will summarise all articles that match the search criteria.
 
-Example: `TARS: search -t +scp +meta -r >100 -c 2014` - _matches pages tagged both "scp" and "meta" with a rating of more than 100 posted in 2014_
+Example: `TARS: search -t +scp +meta -r >100 -c 2014` - _matches pages tagged both "scp" and "meta", with a rating of more than 100, posted in 2014._
+
+Example: `.s Insurgency --rating 20..80 --created 2018-06..2018` - _matches pages that contain the word "Insurgency" in the title, which have a rating of between 20 and 80, and were created between June 1st 2018 and the end of 2018._
 
 If TARS finds more that one article that matches your criteria, it will provide a list of matches and ask if you meant any of them. To pick your article from the list, see the **`showmore`** command.
 
