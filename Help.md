@@ -21,9 +21,9 @@ To force TARS to parse a command, either ping it at the start of the message, or
 * [General Commands](#general)
     * [Help](#help)
     * [Search](#search)
+    * [Last Created](#lastcreated)
     * [Regex Search](#regexsearch)
     * [Show More](#showmore)
-    * [Last Created](#lastcreated)
     * [Tags](#tags)
     * [User](#user)
     * [Author Page](#au)
@@ -121,6 +121,23 @@ Example: `.s Insurgency --rating 20..80 --created 2018-06..2018` - _matches page
 
 If TARS finds more that one article that matches your criteria, it will provide a list of matches and ask if you meant any of them. To pick your article from the list, see the **`showmore`** command.
 
+<a name="lastcreated">
+
+## .lastcreated, .lc, .l, .recent
+
+TARS will generate a list of the 3 most recently created pages.
+
+`.lastcreated [--tags tags] [--author author] [--rating rating] [--created created] [--fullname]`
+
+* **--tags, -t**
+* **--author, -a**
+* **--rating, -r**
+* **--created, -c**
+* **--category, -y**<br>
+Exactly the same implementation as **`.search`** for additional filtering before showing the results.
+
+Example: `.lc -a Croquembouche` - _shows the last 3 articles posted by Croquembouche._
+
 <a name="regexsearch" />
 
 ## .regexsearch, .regexsea, .rsea, .rs
@@ -142,19 +159,6 @@ Anyone can **`.sm`** one of TARS' lists, even if they didn't send the command th
 You can always **`.sm`** the last list that TARS created in a given channel, even if TARS has been offline. When a new list is created in a channel, it will overwrite the old list.
 
 Over time, TARS will learn which articles are picked more often than others, and will move those to the top of the list.
-
-<a name="lastcreated">
-
-## .lastcreated, .lc, .l, .recent
-
-TARS will generate a list of the most recently created pages. 
-
-`.lc [number]`
-
-* **number**<br>
-Change the number of new pages to be listed. The default is 3. The maximum is 10 or the channel's flood limit, whichever is lower. 
-
-This command is on a cooldown to help prevent spam. The cooldown is one minute multiplied by `number`.
 
 <a name="tags" />
 
