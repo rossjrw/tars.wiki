@@ -11,23 +11,14 @@ Command templates: `.commandname requiredargument [optionalargument] [--tagged t
 
 "commandname" is the name of the command. "requiredargument" is required. Anything in [square brackets] is not required. Tagged arguments must come after their tag - for example, in the above command `.commandname requiredargument --tagged taggedargument` is valid, but `.commandname requiredargument taggedargument` is not.
 
-### Deferral
-
-If someone posts a command like `.help` in a channel, if there are multiple bots there, they may all try to parse it at once! To avoid this, SCP IRC bots are in a hierarchy in which the bot at the top will always try to parse the command, and all the other bots will only try to parse it if all the bots above them in the hierarchy are not present.
-
-jarvis is at the top of the hierarchy. Secretary_Helen is next. TARS is right at the bottom.
-
-If jarvis or Secretary_Helen are in the channel, TARS will ignore any commands that they would usually pick up on. Look for 🇯 and/or 🇭 after the command name to see whether or not this is the case for each command.
-
-However, if either of those bots fails the request (e.g. not finding anything in a **`.search`**) then TARS will automatically try as well. (If TARS also fails to find anything, it won't say anything.)
-
-To force TARS to parse a command, either ping it at the start of the message, or prefix the command with two dots, e.g. **`..search`**. jarvis and Secretary_Helen won't pick up on it.
+<br><br><br>
 
 ##### Table of Contents
-* [Non-Commands](#noncommand)
+* [Features](#noncommand)
     * [SCP-matching](#scpmatch)
     * [Chevronning](#chevronning)
     * [Joining/Leaving](#jl)
+    * [Deferral](#deferral)
 * [General Commands](#general)
     * [Help](#help)
     * [Search](#search)
@@ -44,21 +35,23 @@ To force TARS to parse a command, either ping it at the start of the message, or
 * [Controller-only Commands](#controller)
 * [Gimmick Commands](#gimmick)
 
-
-***
-
+<br><br><br>
 
 <a name="noncommand" />
 
-# Non-Commands
+# Features
 
-Sometimes, TARS can do things without you needing to send a command.
+Usually TARS is operated with specific commands, but it has some features that aren't command-related.
+
+<br>
 
 <a name="scpmatch" />
 
 ## SCP-matching
 
 TARS will automatically provide a link for a message that's just an SCP number (it'll ignore any pings in the message). It'll also provide a link for a message that contains an SCP number prefixed with "!", e.g. "!SCP-4000".
+
+<br>
 
 <a name="chevronning" />
 
@@ -81,6 +74,8 @@ Change the number of chevrons to skip commands. `^` will execute the first comma
 
 An empty message that pings TARS and nothing else, eg `TARS:`, is equivalent to `TARS: ^ 1`.
 
+<br>
+
 <a name="jl" />
 
 ## Joining/Leaving
@@ -88,6 +83,24 @@ An empty message that pings TARS and nothing else, eg `TARS:`, is equivalent to 
 TARS will join any channel that it's invited to. This channel will be added to the auto-join list.
 
 If TARS is kicked from a channel, it will leave, and the channel will be removed from the auto-join list.
+
+<br>
+
+<a name="deferral">
+
+## Deferral (to other bots)
+
+If someone posts a command like `.help` in a channel, if there are multiple bots there, they may all try to parse it at once! To avoid this, SCP IRC bots are in a hierarchy in which the bot at the top will always try to parse the command, and all the other bots will only try to parse it if all the bots above them in the hierarchy are not present.
+
+jarvis is at the top of the hierarchy. Secretary_Helen is next. TARS is right at the bottom.
+
+If jarvis or Secretary_Helen are in the channel, TARS will ignore any commands that they would usually pick up on. Look for 🇯 and/or 🇭 after the command name to see whether or not this is the case for each command.
+
+However, if either of those bots fails the request (e.g. not finding anything in a **`.search`**) then TARS will automatically try as well. (If TARS also fails to find anything, it won't say anything.)
+
+To force TARS to parse a command, either ping it at the start of the message, or prefix the command with two dots, e.g. **`..search`**. jarvis and Secretary_Helen won't pick up on it.
+
+<br><br><br>
 
 <a name="general" />
 
@@ -226,6 +239,8 @@ It'll tell you two things:
 1. When the user last sent a message in this channel
 2. When the user last sent a message in any channel
 
+<br><br><br>
+
 <a name="staffonly" />
 
 # Staff-Only Commands
@@ -261,6 +276,8 @@ TARS will ask you for passwords and/or API keys to the accounts. These are neces
 
 At any point during the session, type "ABORT" to cancel everything.
 
+<br><br><br>
+
 <a name="controller" />
 
 # Controller-only Commands
@@ -272,6 +289,8 @@ The following commands will only work if you are a Controller of TARS. The bot o
 * **.die, .shutdown, .kys:** Robots dream of electric sheep
 * **.autojoin [--list] [--add channels] [--remove channels]:** View, add to or remove from the autojoin list
 * **.ff [--add ff] [--remove ff] [--list]:** You know what this does already
+
+<br><br><br>
 
 <a name="gimmick">
 
