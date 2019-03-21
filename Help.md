@@ -11,9 +11,7 @@ Command templates: `.commandname requiredargument [optionalargument] [--tagged t
 
 "commandname" is the name of the command. "requiredargument" is required. Anything in [square brackets] is not required. Tagged arguments must come after their tag - for example, in the above command `.commandname requiredargument --tagged taggedargument` is valid, but `.commandname requiredargument taggedargument` is not.
 
-<br><br><br>
-
-##### Table of Contents
+### Table of Contents
 * [Features](#noncommand)
     * [SCP-matching](#scpmatch)
     * [Chevronning](#chevronning)
