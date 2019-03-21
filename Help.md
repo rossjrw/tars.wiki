@@ -9,7 +9,7 @@ Command templates: `.commandname requiredargument [optionalargument] [--tagged t
 
 "commandname" is the name of the command. "requiredargument" is required. Anything in [square brackets] is not required. Tagged arguments must come after their tag - for example, in the above command `.commandname requiredargument --tagged taggedargument` is valid, but `.commandname requiredargument taggedargument` is not.
 
-If jarvis or Secretary_Helen are in the channel, TARS will ignore any commands that they would usually pick up on. However, if either of those bots fails the request (e.g. not finding anything in a **`.search`**) then TARS will try as well. (If TARS also fails to find anything, it won't say anything.)
+If jarvis or Secretary_Helen are in the channel, TARS will ignore any commands that they would usually pick up on. Look for 🇯 and/or 🇭 after the command name to see whether or not this is the case for each command. However, if either of those bots fails the request (e.g. not finding anything in a **`.search`**) then TARS will try as well. (If TARS also fails to find anything, it won't say anything.)
 
 To force TARS to parse a command, either ping it at the start of the message, or prefix the command with two dots, e.g. **`..search`**.
 
@@ -84,13 +84,13 @@ If TARS is kicked from a channel, it will leave, and the channel will be removed
 
 <a name="help" />
 
-## .help
+## .help 🇯 🇭
 
 Provides a link to both this page and [Quick Commands](https://github.com/rossjrw/tars/wiki/Quick-Commands).
 
 <a name="search" />
 
-## .search, .sea, .s
+## .search, .sea, .s 🇯 🇭
 
 Searches the wiki for pages, and provides URLs and basic info about the page that matches your search criteria.
 
@@ -123,7 +123,7 @@ If TARS finds more that one article that matches your criteria, it will provide 
 
 <a name="lastcreated">
 
-## .lastcreated, .lc, .l, .recent
+## .lastcreated, .lc, .l, .recent 🇯 🇭
 
 TARS will generate a list of the 3 most recently created pages.
 
@@ -148,7 +148,7 @@ Example: `.rs /^SCP-\d*2/` - _matches articles that start with "SCP-" followed b
 
 <a name="showmore" />
 
-## .showmore, .sm
+## .showmore, .sm 🇯 🇭
 
 When TARS presents you with a list of articles to pick from, use this command to pick which one you want to see.
 
@@ -162,7 +162,7 @@ Over time, TARS will learn which articles are picked more often than others, and
 
 <a name="tags" />
 
-## .tags
+## .tags 🇯
 
 Find pages with the given tags.
 
@@ -172,13 +172,13 @@ Find pages with the given tags.
 
 ## .user
 
-`.user username`
+`.user username` 🇯
 
 Fetches the Wikidot user page for a given user. Must specify their Wikidot username exactly.
 
 <a name="au" />
 
-## .authorpage, .author, .au
+## .authorpage, .author, .au 🇯 🇭
 
 `.au [username]`
 
@@ -205,7 +205,7 @@ Example: `.alias "James Bond" James_Bond 007`
 
 <a name="seen" />
 
-## .seen
+## .seen 🇯 🇭
 
 `.seen name`
 
