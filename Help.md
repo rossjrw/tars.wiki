@@ -1,6 +1,8 @@
 | Just want a quick list of commands? See [Quick Commands](https://github.com/rossjrw/tars/wiki/Quick-Commands) |
 | --- |
 
+### What is TARS?
+
 TARS is an IRC bot primarily for aiding IO in social media promotion, but also has a bunch of other things it can do. The following is a list of all the commands that TARS knows.
 
 Whenever you see a command such as `.search`, keep in mind that you can also use this command by pinging TARS at the start of your message: `TARS: search`
@@ -9,9 +11,17 @@ Command templates: `.commandname requiredargument [optionalargument] [--tagged t
 
 "commandname" is the name of the command. "requiredargument" is required. Anything in [square brackets] is not required. Tagged arguments must come after their tag - for example, in the above command `.commandname requiredargument --tagged taggedargument` is valid, but `.commandname requiredargument taggedargument` is not.
 
-If jarvis or Secretary_Helen are in the channel, TARS will ignore any commands that they would usually pick up on. Look for 🇯 and/or 🇭 after the command name to see whether or not this is the case for each command. However, if either of those bots fails the request (e.g. not finding anything in a **`.search`**) then TARS will try as well. (If TARS also fails to find anything, it won't say anything.)
+### Deferral
 
-To force TARS to parse a command, either ping it at the start of the message, or prefix the command with two dots, e.g. **`..search`**.
+If someone posts a command like `.help` in a channel, if there are multiple bots there, they may all try to parse it at once! To avoid this, SCP IRC bots are in a hierarchy in which the bot at the top will always try to parse the command, and all the other bots will only try to parse it if all the bots above them in the hierarchy are not present.
+
+jarvis is at the top of the hierarchy. Secretary_Helen is next. TARS is right at the bottom.
+
+If jarvis or Secretary_Helen are in the channel, TARS will ignore any commands that they would usually pick up on. Look for 🇯 and/or 🇭 after the command name to see whether or not this is the case for each command.
+
+However, if either of those bots fails the request (e.g. not finding anything in a **`.search`**) then TARS will automatically try as well. (If TARS also fails to find anything, it won't say anything.)
+
+To force TARS to parse a command, either ping it at the start of the message, or prefix the command with two dots, e.g. **`..search`**. jarvis and Secretary_Helen won't pick up on it.
 
 ##### Table of Contents
 * [Non-Commands](#noncommand)
@@ -32,6 +42,7 @@ To force TARS to parse a command, either ping it at the start of the message, or
 * [Staff-Only Commands](#staffonly)
     * [Promote](#promote)
 * [Controller-only Commands](#controller)
+* [Gimmick Commands](#gimmick)
 
 
 ***
@@ -261,3 +272,11 @@ The following commands will only work if you are a Controller of TARS. The bot o
 * **.die, .shutdown, .kys:** Robots dream of electric sheep
 * **.autojoin [--list] [--add channels] [--remove channels]:** View, add to or remove from the autojoin list
 * **.ff [--add ff] [--remove ff] [--list]:** You know what this does already
+
+<a name="gimmick">
+
+# Gimmick Commands
+
+The following commands are just simple gimmicks, usually added by request.
+
+* **hug:** Hugs!
