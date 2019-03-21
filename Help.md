@@ -33,7 +33,7 @@ Command templates: `.commandname requiredargument [optionalargument] [--tagged t
 * [Controller-only Commands](#controller)
 * [Gimmick Commands](#gimmick)
 
-<br><br><br>
+<br>
 
 <a name="noncommand" />
 
@@ -41,15 +41,11 @@ Command templates: `.commandname requiredargument [optionalargument] [--tagged t
 
 Usually TARS is operated with specific commands, but it has some features that aren't command-related.
 
-<br>
-
 <a name="scpmatch" />
 
 ## SCP-matching
 
 TARS will automatically provide a link for a message that's just an SCP number (it'll ignore any pings in the message). It'll also provide a link for a message that contains an SCP number prefixed with "!", e.g. "!SCP-4000".
-
-<br>
 
 <a name="chevronning" />
 
@@ -72,8 +68,6 @@ Change the number of chevrons to skip commands. `^` will execute the first comma
 
 An empty message that pings TARS and nothing else, eg `TARS:`, is equivalent to `TARS: ^ 1`.
 
-<br>
-
 <a name="jl" />
 
 ## Joining/Leaving
@@ -81,8 +75,6 @@ An empty message that pings TARS and nothing else, eg `TARS:`, is equivalent to 
 TARS will join any channel that it's invited to. This channel will be added to the auto-join list.
 
 If TARS is kicked from a channel, it will leave, and the channel will be removed from the auto-join list.
-
-<br>
 
 <a name="deferral">
 
@@ -98,7 +90,7 @@ However, if either of those bots fails the request (e.g. not finding anything in
 
 To force TARS to parse a command, either ping it at the start of the message, or prefix the command with two dots, e.g. **`..search`**. jarvis and Secretary_Helen won't pick up on it.
 
-<br><br><br>
+<br>
 
 <a name="general" />
 
@@ -237,7 +229,7 @@ It'll tell you two things:
 1. When the user last sent a message in this channel
 2. When the user last sent a message in any channel
 
-<br><br><br>
+<br>
 
 <a name="staffonly" />
 
@@ -274,7 +266,7 @@ TARS will ask you for passwords and/or API keys to the accounts. These are neces
 
 At any point during the session, type "ABORT" to cancel everything.
 
-<br><br><br>
+<br>
 
 <a name="controller" />
 
@@ -288,7 +280,7 @@ The following commands will only work if you are a Controller of TARS. The bot o
 * **.autojoin [--list] [--add channels] [--remove channels]:** View, add to or remove from the autojoin list
 * **.ff [--add ff] [--remove ff] [--list]:** You know what this does already
 
-<br><br><br>
+<br>
 
 <a name="gimmick">
 
