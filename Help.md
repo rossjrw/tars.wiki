@@ -125,8 +125,10 @@ Exactly the same as **--tags**, except for Wikidot categories instead. Reminder:
 * **--fullname, -f**<br>
 Instead of searching for all words in **title**, TARS will search for a page that exactly matches the **title** (SCP titles included).
 * **--regex, -x**<br>
-Instead of treating **title** as a series of words, TARS will treat it as a single regular expression. If **-r** is specified, **-f** will do nothing. You must start and end the regular expression with `/`.
-* **--summary, -u, -s**<br>
+Instead of treating **title** as a series of words, TARS will treat it as a single regular expression. If **-x** is specified, **-f** will do nothing. You must start and end the regular expression with `/`.
+* **--random, -n, -d**<br>
+If your search matches more than one article, TARS will return a random one from the list.
+* **--summary, -s, -u**<br>
 Instead of providing a link to a single article, TARS will summarise all articles that match the search criteria.
 
 Example: `TARS: search -t +scp +meta -r >100 -c 2014` - _matches pages tagged both "scp" and "meta", with a rating of more than 100, posted in 2014._
