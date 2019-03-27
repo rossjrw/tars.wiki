@@ -186,9 +186,9 @@ Find pages with the given tags.
 
 <a name="user">
 
-## .user
+## .user 🇯 🇭
 
-`.user username` 🇯
+`.user username`
 
 Fetches the Wikidot user page for a given user. Must specify their Wikidot username exactly.
 
