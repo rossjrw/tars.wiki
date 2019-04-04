@@ -1,6 +1,8 @@
 | Just want a quick list of commands? See [Quick Commands](https://github.com/rossjrw/tars/wiki/Quick-Commands) |
 | --- |
 
+This file has been deprecated in favour of the html one
+
 ### What is TARS?
 
 TARS is an IRC bot primarily for aiding IO in social media promotion, but also has a bunch of other things it can do. The following is a list of all the commands that TARS knows.
@@ -23,8 +25,6 @@ Command templates: `.commandname requiredargument [optionalargument] [--tagged t
     * [Last Created](#lastcreated)
     * [Regex Search](#regexsearch)
     * [Show More](#showmore)
-    * [Tags](#tags)
-    * [User](#user)
     * [Author Page](#au)
     * [Alias](#alias)
     * [Seen](#seen)
@@ -176,22 +176,6 @@ You can always **`.sm`** the last list that TARS created in a given channel, eve
 
 Over time, TARS will learn which articles are picked more often than others, and will move those to the top of the list.
 
-<a name="tags" />
-
-## .tags 🇯
-
-Find pages with the given tags.
-
-`.tags tale alchemy-department` is the same as `.search -t +tale +alchemy-department`.
-
-<a name="user">
-
-## .user 🇯 🇭
-
-`.user username`
-
-Fetches the Wikidot user page for a given user. Must specify their Wikidot username exactly.
-
 <a name="au" />
 
 ## .authorpage, .author, .au 🇯 🇭
@@ -291,3 +275,16 @@ The following commands will only work if you are a Controller of TARS. The bot o
 The following commands are just simple gimmicks, usually added by request.
 
 * **hug:** Hugs!
+* **.tags 🇯
+
+Find pages with the given tags.
+
+`.tags tale alchemy-department` is the same as `.search -t +tale +alchemy-department`.
+
+<a name="user">
+
+## .user 🇯 🇭
+
+`.user username`
+
+Fetches the Wikidot user page for a given user. Must specify their Wikidot username exactly.
